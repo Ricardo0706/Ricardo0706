@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ricardo0706/Ricardo0706/main/assets/banner.svg" alt="Hey, I'm Ricardo. Computer Science and Engineering student at ITMO University. Backend and AI engineer: Java, Spring Boot, Python, PostgreSQL. Angola to Russia." width="100%"/>
+  <img src="https://raw.githubusercontent.com/Ricardo0706/Ricardo0706/main/assets/banner.svg" alt="Hey, I'm Ricardo. Computer Science and Engineering student at ITMO University. Backend and AI engineer: Python, Java, Spring Boot, PostgreSQL. Angola to Russia." width="100%"/>
 </p>
 
 ---
