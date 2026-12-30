@@ -4,12 +4,6 @@
 
 ---
 
-## 👨🏾‍💻 About Me
-
-Computer Science and Engineering student at **ITMO University**, focused on **backend and AI engineering**. Previously an Information Systems Technician at Angola's Ministry of Health, working with a database of 5,000+ employee records, where SQL queries cut report preparation from 4 days to under 24 hours.
-
----
-
 ## 🚀 Featured Projects
 
 ### 🩸 BloodGuard

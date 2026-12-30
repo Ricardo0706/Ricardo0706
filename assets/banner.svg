@@ -66,10 +66,11 @@
   <text class="sans" x="36" y="308" font-size="24" font-weight="700" fill="#ffffff">Computer Science &amp; Engineering Student @ ITMO University</text>
   <text class="sans" x="36" y="344" font-size="21" font-weight="600" fill="#a7f3d0">Backend &amp; AI Engineer | Java • Python • PostgreSQL</text>
 
-  <text class="sans" x="36" y="388" font-size="16" fill="#a1a1aa">I'm a Computer Science and Engineering student at ITMO University, focused on backend and AI</text>
-  <text class="sans" x="36" y="412" font-size="16" fill="#a1a1aa">engineering and improving my software engineering skills.</text>
+  <text class="sans" x="36" y="380" font-size="16" fill="#a1a1aa">Computer Science and Engineering student at ITMO University, focused on backend and AI engineering.</text>
+  <text class="sans" x="36" y="402" font-size="16" fill="#a1a1aa">Previously an Information Systems Technician at Angola's Ministry of Health, working with a database of</text>
+  <text class="sans" x="36" y="424" font-size="16" fill="#a1a1aa">5,000+ employee records, where SQL queries cut report preparation from 4 days to under 24 hours.</text>
 
-  <text class="mono" x="36" y="448" font-size="16" fill="#71717a">Angola → Russia</text>
+  <text class="mono" x="36" y="452" font-size="16" fill="#71717a">Angola → Russia</text>
 
   <!-- divider -->
   <line x1="36" y1="474" x2="964" y2="474" stroke="#ffffff" stroke-opacity="0.1"/>
