@@ -1,6 +1,12 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ricardo0706/Ricardo0706/main/assets/banner.svg" alt="Hey, I'm Ricardo. Computer Science and Engineering student at ITMO University. Aspiring backend developer: Java, Spring Boot, PostgreSQL. Angola to Russia." width="100%"/>
+  <img src="https://raw.githubusercontent.com/Ricardo0706/Ricardo0706/main/assets/banner.svg" alt="Hey, I'm Ricardo. Computer Science and Engineering student at ITMO University. Backend and AI engineer: Java, Spring Boot, Python, PostgreSQL. Angola to Russia." width="100%"/>
 </p>
+
+---
+
+## 👨🏾‍💻 About Me
+
+Computer Science and Engineering student at **ITMO University**, focused on **backend and AI engineering**. Previously an Information Systems Technician at Angola's Ministry of Health, working with a database of 5,000+ employee records, where SQL queries cut report preparation from 4 days to under 24 hours.
 
 ---
 
@@ -12,14 +18,31 @@
 
 🔗 **[View Project](https://github.com/Ricardo0706/BloodGuard)**
 
+### 🩺 NorthMed AI
+
+**Chrome extension that fact-checks medical claims in YouTube videos**, using YandexGPT and the Alice voice assistant. Built with team NorthBridge AI, which I founded.
+
+🏆 **2nd place, ITMO × Yandex hackathon (2026)**
+
+🔗 **[View Project](https://github.com/Ricardo0706/NorthMedAI)**
+
+---
+
+## 🛠️ Tech Stack
+
+**Backend:** Java, Spring Boot, REST APIs<br>
+**AI Engineering:** LLM API integration (YandexGPT, Yandex AI Studio), prompt engineering<br>
+**Databases:** PostgreSQL, SQL<br>
+**Tools:** Git, GitHub
+
+**Currently learning and building with:** Python, FastAPI, RAG, AI Agents, LangChain, LangGraph, Embeddings, Vector Databases (pgvector), Model Context Protocol (MCP), LLM Evaluation, Docker
+
 ---
 
 ## 🎯 Currently
 
-🔭 Building backend projects with **Java & Spring Boot**<br>
-🌱 Deepening my knowledge of **software architecture, databases and system design**<br>
 📚 Studying **Computer Science & Engineering at ITMO University**<br>
-💼 Open to **Internship & Junior Backend Developer opportunities**
+💼 Open to **2027 internships and junior Backend / AI Engineering roles**
 
 ---
 
